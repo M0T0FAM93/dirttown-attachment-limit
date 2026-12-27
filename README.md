@@ -2,7 +2,7 @@
 
 ![Dirt Town](game.jpg)
 
-[Download RepoReaper for Windows](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/RepoReaper.exe) and choose **Attachment Limit Increaser** in the library. Close Dirt Town before changing mods.
+[Download Dirt Town Mod Launcher for Windows](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe) and choose **Attachment Limit Increaser** in the library. Close Dirt Town before changing mods.
 
 - Changes the parked attachment setting from 2 to 100. Vehicle limits stay the same.
 - **Leaving a ton of tools out can tank your FPS.** Send back extras before uninstalling.
